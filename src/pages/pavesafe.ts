@@ -4,6 +4,7 @@ export function pavesafePage(): string {
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="icon" type="image/svg+xml" href="/static/favicon.svg">
   <title>PaveSafe Pavers | Premium Recycled Rubber Equine Surfacing</title>
   <meta name="description" content="Millions of sq. ft. installed worldwide. 100% recycled rubber pavers for equine facilities. Churchill Downs, Keeneland, Santa Anita & more. Slip-resistant, shock-absorbing, eco-friendly.">
   <script src="https://cdn.tailwindcss.com"></script>
@@ -24,6 +25,10 @@ export function pavesafePage(): string {
     * { font-family: 'Inter', sans-serif; }
     .font-heading { font-family: 'Outfit', sans-serif; }
     .pave-hero { background: linear-gradient(135deg, #1c1917 0%, #44403c 40%, #292524 100%); }
+    .pave-hero-img { position: relative; }
+    .pave-hero-img::before { content: ''; position: absolute; inset: 0; background: url("https://sspark.genspark.ai/cfimages?u1=mt%2FR3c%2F4KHvB92JKobWiDp00A9N0ia6oeFEtRNlJ3PNotMyiXu9TSlMjoVh2ECplyH6b69B0cl%2BnMxskMFogvk4acbz%2FCk3RWKb2PLX6GPtfYX6DPW3CRCDrw0DdIk4YgPsel063MCCwht2WRTME&u2=dQVAiyRgQTtQo5LN&width=2560") center/cover no-repeat; opacity: 0.2; }
+    .product-img { width: 100%; height: 100%; object-fit: cover; }
+    .img-overlay { position: absolute; inset: 0; background: linear-gradient(to top, rgba(0,0,0,0.5) 0%, rgba(0,0,0,0.05) 60%); z-index: 1; }
     .terra-gradient { background: linear-gradient(135deg, #b91c1c 0%, #ef4444 100%); }
     .glass { backdrop-filter: blur(16px); background: rgba(255,255,255,0.05); border: 1px solid rgba(255,255,255,0.08); }
     .card-lift { transition: all 0.4s cubic-bezier(0.25, 0.46, 0.45, 0.94); }
@@ -74,7 +79,7 @@ export function pavesafePage(): string {
   </nav>
 
   <!-- Hero -->
-  <section class="pave-hero paver-pattern min-h-screen flex items-center relative overflow-hidden">
+  <section class="pave-hero pave-hero-img paver-pattern min-h-screen flex items-center relative overflow-hidden">
     <div class="absolute inset-0">
       <div class="absolute top-20 right-20 w-72 h-72 bg-red-500 rounded-full blur-[180px] opacity-10"></div>
       <div class="absolute bottom-20 left-20 w-60 h-60 bg-orange-500 rounded-full blur-[140px] opacity-10"></div>
@@ -200,9 +205,10 @@ export function pavesafePage(): string {
       <div class="grid md:grid-cols-3 gap-8">
         <!-- Rubber Pavers -->
         <div class="card-lift bg-white rounded-3xl overflow-hidden shadow-sm border border-gray-100">
-          <div class="h-52 bg-gradient-to-br from-red-800 to-red-950 flex items-center justify-center relative">
-            <i class="fas fa-border-all text-red-300/60 text-7xl"></i>
-            <div class="absolute top-4 right-4 bg-red-500 text-white text-xs font-bold px-3 py-1 rounded-full">#1 SELLER</div>
+          <div class="h-52 relative overflow-hidden">
+            <img src="https://sspark.genspark.ai/cfimages?u1=sNDWQIhexwGN2BxNK491jFqg0JKl2vaNJTYKkU60p0iIPjaMxe%2Bi4O0zwT8TQEwOg4anu%2FDfrbvtFBdwfpn9zKMu3q%2B7pfp%2BJliT4AuJ8dbHST0rT0Yex6T2vm0%3D&u2=bZZyjy8RyqZ3g2cO&width=2560" alt="PaveSafe Interlocking Rubber Pavers in barn aisle" class="product-img" onerror="this.parentElement.style.background='linear-gradient(135deg,#991b1b,#450a0a)'">
+            <div class="img-overlay"></div>
+            <div class="absolute top-4 right-4 bg-red-500 text-white text-xs font-bold px-3 py-1 rounded-full z-10">#1 SELLER</div>
           </div>
           <div class="p-6">
             <h3 class="font-heading text-xl font-bold">Interlocking Rubber Pavers</h3>
@@ -218,8 +224,9 @@ export function pavesafePage(): string {
         </div>
         <!-- Beveled Edges -->
         <div class="card-lift bg-white rounded-3xl overflow-hidden shadow-sm border border-gray-100">
-          <div class="h-52 bg-gradient-to-br from-stone-700 to-stone-900 flex items-center justify-center relative">
-            <i class="fas fa-angle-double-right text-stone-400/60 text-7xl"></i>
+          <div class="h-52 relative overflow-hidden">
+            <img src="https://sspark.genspark.ai/cfimages?u1=mt%2FR3c%2F4KHvB92JKobWiDp00A9N0ia6oeFEtRNlJ3PNotMyiXu9TSlMjoVh2ECplyH6b69B0cl%2BnMxskMFogvk4acbz%2FCk3RWKb2PLX6GPtfYX6DPW3CRCDrw0DdIk4YgPsel063MCCwht2WRTME&u2=dQVAiyRgQTtQo5LN&width=2560" alt="PaveSafe Beveled Edge Transitions" class="product-img" onerror="this.parentElement.style.background='linear-gradient(135deg,#44403c,#1c1917)'">
+            <div class="img-overlay"></div>
           </div>
           <div class="p-6">
             <h3 class="font-heading text-xl font-bold">Beveled Edge Transitions</h3>
@@ -235,8 +242,9 @@ export function pavesafePage(): string {
         </div>
         <!-- Wall Tiles -->
         <div class="card-lift bg-white rounded-3xl overflow-hidden shadow-sm border border-gray-100">
-          <div class="h-52 bg-gradient-to-br from-emerald-800 to-emerald-950 flex items-center justify-center relative">
-            <i class="fas fa-th-large text-emerald-400/60 text-7xl"></i>
+          <div class="h-52 relative overflow-hidden">
+            <img src="https://sspark.genspark.ai/cfimages?u1=oTdKQ3DqY5CtiJ20QTF5v5AoVWcz2crfLDtL3lVWbbkDc6VL0k6nMHZCg3h9%2FEQ6GDOa%2Bl1CydQl%2BVZSbEC0IsrYyRsLwHZcSxIJ&u2=7b5i11YZG%2BTf18kX&width=2560" alt="PaveSafe Rubber Wall Tiles" class="product-img" onerror="this.parentElement.style.background='linear-gradient(135deg,#166534,#052e16)'">
+            <div class="img-overlay"></div>
           </div>
           <div class="p-6">
             <h3 class="font-heading text-xl font-bold">Rubber Wall Tiles</h3>
@@ -387,7 +395,56 @@ export function pavesafePage(): string {
   </section>
 
   <!-- Notable Installations -->
-  <section id="installations" class="py-24 pave-hero relative overflow-hidden">
+  <section id="installations" class="py-24 bg-white">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="text-center mb-16">
+        <span class="text-red-600 font-semibold text-sm uppercase tracking-[0.2em]">Installation Gallery</span>
+        <h2 class="font-heading text-4xl font-bold mt-3">See PaveSafe In Action</h2>
+        <p class="text-gray-500 mt-4 max-w-2xl mx-auto">From barn aisles to breeding sheds, see how PaveSafe pavers transform equestrian facilities worldwide.</p>
+      </div>
+      <div class="grid grid-cols-2 md:grid-cols-3 gap-4 mb-16">
+        <div class="rounded-2xl overflow-hidden h-56 relative group">
+          <img src="https://sspark.genspark.ai/cfimages?u1=sNDWQIhexwGN2BxNK491jFqg0JKl2vaNJTYKkU60p0iIPjaMxe%2Bi4O0zwT8TQEwOg4anu%2FDfrbvtFBdwfpn9zKMu3q%2B7pfp%2BJliT4AuJ8dbHST0rT0Yex6T2vm0%3D&u2=bZZyjy8RyqZ3g2cO&width=2560" alt="Barn aisle with rubber pavers" class="w-full h-full object-cover group-hover:scale-105 transition duration-500">
+          <div class="absolute inset-0 bg-gradient-to-t from-black/60 to-transparent opacity-0 group-hover:opacity-100 transition">
+            <div class="absolute bottom-4 left-4 text-white font-heading font-bold">Barn Aisle Way</div>
+          </div>
+        </div>
+        <div class="rounded-2xl overflow-hidden h-56 relative group">
+          <img src="https://sspark.genspark.ai/cfimages?u1=mt%2FR3c%2F4KHvB92JKobWiDp00A9N0ia6oeFEtRNlJ3PNotMyiXu9TSlMjoVh2ECplyH6b69B0cl%2BnMxskMFogvk4acbz%2FCk3RWKb2PLX6GPtfYX6DPW3CRCDrw0DdIk4YgPsel063MCCwht2WRTME&u2=dQVAiyRgQTtQo5LN&width=2560" alt="Rubber pavers for equine facility" class="w-full h-full object-cover group-hover:scale-105 transition duration-500">
+          <div class="absolute inset-0 bg-gradient-to-t from-black/60 to-transparent opacity-0 group-hover:opacity-100 transition">
+            <div class="absolute bottom-4 left-4 text-white font-heading font-bold">Paddock Surfacing</div>
+          </div>
+        </div>
+        <div class="rounded-2xl overflow-hidden h-56 relative group">
+          <img src="https://sspark.genspark.ai/cfimages?u1=oTdKQ3DqY5CtiJ20QTF5v5AoVWcz2crfLDtL3lVWbbkDc6VL0k6nMHZCg3h9%2FEQ6GDOa%2Bl1CydQl%2BVZSbEC0IsrYyRsLwHZcSxIJ&u2=7b5i11YZG%2BTf18kX&width=2560" alt="Interlocking rubber pavers close-up" class="w-full h-full object-cover group-hover:scale-105 transition duration-500">
+          <div class="absolute inset-0 bg-gradient-to-t from-black/60 to-transparent opacity-0 group-hover:opacity-100 transition">
+            <div class="absolute bottom-4 left-4 text-white font-heading font-bold">Dog-Bone Interlock</div>
+          </div>
+        </div>
+        <div class="rounded-2xl overflow-hidden h-56 relative group">
+          <img src="https://sspark.genspark.ai/cfimages?u1=7hu%2FLAuke%2BkqF5Q0F%2BKsVHAT1DprZE4eAXbHwRJ91ppQtMos39HGiOHBIamdiTwqdsQFoYnu6p4nJIPuxi%2FLnw3YaGHw%2BM0JJzmOl9vciFdDPjxV7SM%3D&u2=u%2Fiae1JrCBdSbaQp&width=2560" alt="Paver installation at barn" class="w-full h-full object-cover group-hover:scale-105 transition duration-500">
+          <div class="absolute inset-0 bg-gradient-to-t from-black/60 to-transparent opacity-0 group-hover:opacity-100 transition">
+            <div class="absolute bottom-4 left-4 text-white font-heading font-bold">Tru-Step Installation</div>
+          </div>
+        </div>
+        <div class="rounded-2xl overflow-hidden h-56 relative group">
+          <img src="https://sspark.genspark.ai/cfimages?u1=uspPz89cjRq8rXeJjV8XS9lV9J7EmYiG4NcclgTipPge9WKi1bztYdqwThtFNY9UKm7tbj7D2QBRbijLaCq%2BC8zJvgUR%2Fvz172j1&u2=EILoNMhmMr78tBz5&width=2560" alt="SureGrip rubber pavers" class="w-full h-full object-cover group-hover:scale-105 transition duration-500">
+          <div class="absolute inset-0 bg-gradient-to-t from-black/60 to-transparent opacity-0 group-hover:opacity-100 transition">
+            <div class="absolute bottom-4 left-4 text-white font-heading font-bold">Wash Stall Installation</div>
+          </div>
+        </div>
+        <div class="rounded-2xl overflow-hidden h-56 relative group">
+          <img src="https://sspark.genspark.ai/cfimages?u1=gpqnI4AQU%2BYwpfv%2FsVbadfaxF3jztAw%2BmrFxCxJEe8T0%2FBDOZcATz92e3rf8houqEK98MES8z6W2YoIWxtjd%2B7FT9IDr&u2=7%2B4jsA%2FNgm7RwYWz&width=2560" alt="Horse walking on rubber pavers" class="w-full h-full object-cover group-hover:scale-105 transition duration-500">
+          <div class="absolute inset-0 bg-gradient-to-t from-black/60 to-transparent opacity-0 group-hover:opacity-100 transition">
+            <div class="absolute bottom-4 left-4 text-white font-heading font-bold">Grooming Area</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Trusted Venues -->
+  <section class="py-24 pave-hero relative overflow-hidden">
     <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
       <div class="text-center mb-16">
         <span class="text-red-400 font-semibold text-sm uppercase tracking-[0.2em]">Trusted By The Best</span>

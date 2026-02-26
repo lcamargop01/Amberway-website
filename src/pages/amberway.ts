@@ -4,6 +4,7 @@ export function amberwayPage(): string {
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="icon" type="image/svg+xml" href="/static/favicon.svg">
   <title>Amberway Equine | Premium Equine Products & Solutions</title>
   <meta name="description" content="Everything for the barn, but the barn. Premium equine products for private facilities, boarding operations, and racing. StableComfort, Stall Grid, Fencing, Arena Footing & more.">
   <script src="https://cdn.tailwindcss.com"></script>
@@ -29,6 +30,11 @@ export function amberwayPage(): string {
     * { font-family: 'Inter', sans-serif; }
     .font-display { font-family: 'Playfair Display', serif; }
     .hero-gradient { background: linear-gradient(135deg, #1a1a2e 0%, #2d1810 50%, #1a1a2e 100%); }
+    .hero-bg { position: relative; }
+    .hero-bg::before { content: ''; position: absolute; inset: 0; background: url("https://sspark.genspark.ai/cfimages?u1=rW2W6uQjsZeCebBX4rzOQOdHGhgC1%2FMnx96ZeE9j9W14yf3XPoNmHE39kGoXARQgDNo2S6AulGUKSTUED2u%2FySlYmgtWEGRVHmGNxpuBQIrkBeNmimKS9alDmDJQRO8wkycz9ETw6Jhs%2B5Q%3D&u2=hnhTxEtJu4vikgbD&width=2560") center/cover no-repeat; opacity: 0.18; }
+    .product-img { width: 100%; height: 100%; object-fit: cover; }
+    .img-overlay { position: absolute; inset: 0; background: linear-gradient(to top, rgba(0,0,0,0.6) 0%, rgba(0,0,0,0.1) 60%); z-index: 1; }
+    .img-card-content { position: relative; z-index: 2; }
     .gold-gradient { background: linear-gradient(135deg, #d68025 0%, #e9bc7d 50%, #d68025 100%); }
     .card-hover { transition: all 0.4s cubic-bezier(0.25, 0.46, 0.45, 0.94); }
     .card-hover:hover { transform: translateY(-8px); box-shadow: 0 25px 60px rgba(0,0,0,0.15); }
@@ -87,7 +93,7 @@ export function amberwayPage(): string {
   </nav>
 
   <!-- Hero Section -->
-  <section class="hero-gradient relative min-h-screen flex items-center overflow-hidden">
+  <section class="hero-gradient hero-bg relative min-h-screen flex items-center overflow-hidden">
     <div class="absolute inset-0 opacity-20">
       <div class="absolute top-0 right-0 w-96 h-96 bg-amber-500 rounded-full blur-[150px]"></div>
       <div class="absolute bottom-0 left-0 w-80 h-80 bg-amber-700 rounded-full blur-[120px]"></div>
@@ -161,15 +167,13 @@ export function amberwayPage(): string {
 
         <!-- StableComfort -->
         <div class="card-hover bg-white rounded-3xl overflow-hidden shadow-sm border border-gray-100 product-card" data-category="comfort">
-          <div class="h-56 bg-gradient-to-br from-amber-800 to-amber-950 flex items-center justify-center relative overflow-hidden">
-            <div class="absolute inset-0 opacity-20">
-              <div class="absolute top-4 right-4 w-32 h-32 bg-amber-400 rounded-full blur-[60px]"></div>
-            </div>
-            <div class="text-center relative z-10">
-              <i class="fas fa-bed text-amber-300 text-5xl mb-3"></i>
+          <div class="h-56 relative overflow-hidden">
+            <img src="https://sspark.genspark.ai/cfimages?u1=yHmMnzMkpotlDr28zp786llzBoHe8fM7kPSShB1ZRyZ97cMsr%2BmXn4AbMXvwkXSPfYNVLPHbD16k8k%2BzwjkgwtQ9Fx3Mu6fNzt%2FLQ3MgKIGR0%2Fo9JzwZ&u2=%2F5m14PPKAEtp6Ilr&width=2560" alt="StableComfort Mattress" class="product-img" onerror="this.parentElement.style.background='linear-gradient(135deg,#92400e,#451a03)'">
+            <div class="img-overlay"></div>
+            <div class="absolute bottom-4 left-4 img-card-content">
               <div class="text-amber-200 font-display text-lg font-semibold">StableComfort</div>
             </div>
-            <div class="absolute top-4 right-4 bg-red-500 text-white text-xs font-bold px-3 py-1 rounded-full">BESTSELLER</div>
+            <div class="absolute top-4 right-4 bg-red-500 text-white text-xs font-bold px-3 py-1 rounded-full z-10">BESTSELLER</div>
           </div>
           <div class="p-6">
             <h3 class="font-display text-xl font-bold text-gray-900">StableComfort by Promat</h3>
@@ -188,12 +192,10 @@ export function amberwayPage(): string {
 
         <!-- PaveSafe Pavers -->
         <div class="card-hover bg-white rounded-3xl overflow-hidden shadow-sm border border-gray-100 product-card" data-category="comfort">
-          <div class="h-56 bg-gradient-to-br from-red-900 to-red-950 flex items-center justify-center relative overflow-hidden">
-            <div class="absolute inset-0 opacity-20">
-              <div class="absolute bottom-4 left-4 w-32 h-32 bg-red-400 rounded-full blur-[60px]"></div>
-            </div>
-            <div class="text-center relative z-10">
-              <i class="fas fa-border-all text-red-300 text-5xl mb-3"></i>
+          <div class="h-56 relative overflow-hidden">
+            <img src="https://sspark.genspark.ai/cfimages?u1=mt%2FR3c%2F4KHvB92JKobWiDp00A9N0ia6oeFEtRNlJ3PNotMyiXu9TSlMjoVh2ECplyH6b69B0cl%2BnMxskMFogvk4acbz%2FCk3RWKb2PLX6GPtfYX6DPW3CRCDrw0DdIk4YgPsel063MCCwht2WRTME&u2=dQVAiyRgQTtQo5LN&width=2560" alt="PaveSafe Rubber Pavers" class="product-img" onerror="this.parentElement.style.background='linear-gradient(135deg,#7f1d1d,#450a0a)'">
+            <div class="img-overlay"></div>
+            <div class="absolute bottom-4 left-4 img-card-content">
               <div class="text-red-200 font-display text-lg font-semibold">PaveSafe</div>
             </div>
           </div>
@@ -214,12 +216,10 @@ export function amberwayPage(): string {
 
         <!-- Stall Grid -->
         <div class="card-hover bg-white rounded-3xl overflow-hidden shadow-sm border border-gray-100 product-card" data-category="comfort">
-          <div class="h-56 bg-gradient-to-br from-gray-800 to-gray-950 flex items-center justify-center relative overflow-hidden">
-            <div class="absolute inset-0 opacity-20">
-              <div class="absolute top-4 left-4 w-32 h-32 bg-gray-400 rounded-full blur-[60px]"></div>
-            </div>
-            <div class="text-center relative z-10">
-              <i class="fas fa-th text-gray-300 text-5xl mb-3"></i>
+          <div class="h-56 relative overflow-hidden">
+            <img src="https://sspark.genspark.ai/cfimages?u1=nQdXArqRsjCjbcO8D92GCN3t3TJazstdTV3JyCR3mtwZfZeRROm6Q%2Fr3EQ0CnUc1y5q3VRVyWiaPAeCbKcXun1W5oEBL2yYKsMuUDXAsVoNpG6%2F1x%2F0wdg2kcHxQqPX9fxNs&u2=ila0zO6SHVmm45bZ&width=2560" alt="Stall Grid System" class="product-img" onerror="this.parentElement.style.background='linear-gradient(135deg,#1f2937,#030712)'">
+            <div class="img-overlay"></div>
+            <div class="absolute bottom-4 left-4 img-card-content">
               <div class="text-gray-200 font-display text-lg font-semibold">Stall Grid</div>
             </div>
           </div>
@@ -240,15 +240,13 @@ export function amberwayPage(): string {
 
         <!-- Lucas Equine -->
         <div class="card-hover bg-white rounded-3xl overflow-hidden shadow-sm border border-gray-100 product-card" data-category="stalls">
-          <div class="h-56 bg-gradient-to-br from-forest-800 to-forest-900 flex items-center justify-center relative overflow-hidden">
-            <div class="absolute inset-0 opacity-20">
-              <div class="absolute bottom-4 right-4 w-32 h-32 bg-green-400 rounded-full blur-[60px]"></div>
-            </div>
-            <div class="text-center relative z-10">
-              <i class="fas fa-door-open text-green-300 text-5xl mb-3"></i>
+          <div class="h-56 relative overflow-hidden">
+            <img src="https://sspark.genspark.ai/cfimages?u1=bcZvj%2BrJa7AicvIbV1vV1kCPCn9nEYzu5g3PRXduxMj2yLb5av8TxNPtxbVNs5iU%2BwGDZR5HNHuYiarlzCiAe91awOUlK%2FB5oNq6K7tT7T1wbXXzt2FK00yMThR6v280&u2=R7JCfja%2F8M655PfQ&width=2560" alt="Lucas Equine Horse Stalls" class="product-img" onerror="this.parentElement.style.background='linear-gradient(135deg,#166534,#052e16)'">
+            <div class="img-overlay"></div>
+            <div class="absolute bottom-4 left-4 img-card-content">
               <div class="text-green-200 font-display text-lg font-semibold">Lucas Equine</div>
             </div>
-            <div class="absolute top-4 right-4 bg-amber-500 text-white text-xs font-bold px-3 py-1 rounded-full">PREMIUM</div>
+            <div class="absolute top-4 right-4 bg-amber-500 text-white text-xs font-bold px-3 py-1 rounded-full z-10">PREMIUM</div>
           </div>
           <div class="p-6">
             <h3 class="font-display text-xl font-bold text-gray-900">Lucas Equine Stalls & Gates</h3>
@@ -267,12 +265,10 @@ export function amberwayPage(): string {
 
         <!-- EquiLumination -->
         <div class="card-hover bg-white rounded-3xl overflow-hidden shadow-sm border border-gray-100 product-card" data-category="equipment">
-          <div class="h-56 bg-gradient-to-br from-blue-900 to-indigo-950 flex items-center justify-center relative overflow-hidden">
-            <div class="absolute inset-0 opacity-20">
-              <div class="absolute top-4 right-4 w-32 h-32 bg-blue-400 rounded-full blur-[60px]"></div>
-            </div>
-            <div class="text-center relative z-10">
-              <i class="fas fa-lightbulb text-blue-300 text-5xl mb-3"></i>
+          <div class="h-56 relative overflow-hidden">
+            <img src="https://sspark.genspark.ai/cfimages?u1=Alg%2BuhnP7c5xrzj8Hy42futpuBjkUAUeQz7ODcppjhyoPH%2BkizWImn%2BpvXa3XNCHk11pfHl%2F27J3kzxkA3n1Xv7714S3qshkXfEeRr9TCEqzoeyy8ogJCNUSAS%2FSsY2y3HuQiPgi&u2=dqifGNPiT4Uy%2BpKf&width=2560" alt="EquiLumination Barn Lighting" class="product-img" onerror="this.parentElement.style.background='linear-gradient(135deg,#1e3a8a,#1e1b4b)'">
+            <div class="img-overlay"></div>
+            <div class="absolute bottom-4 left-4 img-card-content">
               <div class="text-blue-200 font-display text-lg font-semibold">EquiLumination</div>
             </div>
           </div>
@@ -293,12 +289,10 @@ export function amberwayPage(): string {
 
         <!-- Cool Barns -->
         <div class="card-hover bg-white rounded-3xl overflow-hidden shadow-sm border border-gray-100 product-card" data-category="equipment">
-          <div class="h-56 bg-gradient-to-br from-cyan-800 to-teal-950 flex items-center justify-center relative overflow-hidden">
-            <div class="absolute inset-0 opacity-20">
-              <div class="absolute bottom-4 left-4 w-32 h-32 bg-cyan-400 rounded-full blur-[60px]"></div>
-            </div>
-            <div class="text-center relative z-10">
-              <i class="fas fa-fan text-cyan-300 text-5xl mb-3"></i>
+          <div class="h-56 relative overflow-hidden">
+            <img src="https://sspark.genspark.ai/cfimages?u1=XbvNMdp77gFVNfPSEBXilU48TtpPyQak0xRVwFnVxueCNSbDM6EJs6llI6gHmzGMq7PKmPmBBvxCFlhtvCc5UfuUT1pDSRt2sqmYx4LScUCSPlXyCc%2Fgafrk34U%2Fao44qC%2BrFj3tVxYyBSbcXxi%2F6a5cXR3Ei4Ui8S3nd7O70dE8&u2=QzAX11AJV1jQWrP%2F&width=2560" alt="Cool Barns Ventilation" class="product-img" onerror="this.parentElement.style.background='linear-gradient(135deg,#155e75,#134e4a)'">
+            <div class="img-overlay"></div>
+            <div class="absolute bottom-4 left-4 img-card-content">
               <div class="text-cyan-200 font-display text-lg font-semibold">Cool Barns</div>
             </div>
           </div>
@@ -319,12 +313,10 @@ export function amberwayPage(): string {
 
         <!-- Arena Footing -->
         <div class="card-hover bg-white rounded-3xl overflow-hidden shadow-sm border border-gray-100 product-card" data-category="arena">
-          <div class="h-56 bg-gradient-to-br from-yellow-800 to-yellow-950 flex items-center justify-center relative overflow-hidden">
-            <div class="absolute inset-0 opacity-20">
-              <div class="absolute top-4 left-4 w-32 h-32 bg-yellow-400 rounded-full blur-[60px]"></div>
-            </div>
-            <div class="text-center relative z-10">
-              <i class="fas fa-mountain text-yellow-300 text-5xl mb-3"></i>
+          <div class="h-56 relative overflow-hidden">
+            <img src="https://images.unsplash.com/photo-1509114397022-ed747cca3f65?w=800&q=80" alt="Premium Arena Footing" class="product-img" onerror="this.parentElement.style.background='linear-gradient(135deg,#854d0e,#422006)'">
+            <div class="img-overlay"></div>
+            <div class="absolute bottom-4 left-4 img-card-content">
               <div class="text-yellow-200 font-display text-lg font-semibold">Arena Footing</div>
             </div>
           </div>
@@ -345,12 +337,10 @@ export function amberwayPage(): string {
 
         <!-- HDPE Fencing -->
         <div class="card-hover bg-white rounded-3xl overflow-hidden shadow-sm border border-gray-100 product-card" data-category="fencing">
-          <div class="h-56 bg-gradient-to-br from-emerald-800 to-emerald-950 flex items-center justify-center relative overflow-hidden">
-            <div class="absolute inset-0 opacity-20">
-              <div class="absolute bottom-4 right-4 w-32 h-32 bg-emerald-400 rounded-full blur-[60px]"></div>
-            </div>
-            <div class="text-center relative z-10">
-              <i class="fas fa-grip-lines text-emerald-300 text-5xl mb-3"></i>
+          <div class="h-56 relative overflow-hidden">
+            <img src="https://images.unsplash.com/photo-1606567595334-d39972c85dbe?w=800&q=80" alt="HDPE Fencing" class="product-img" onerror="this.parentElement.style.background='linear-gradient(135deg,#166534,#052e16)'">
+            <div class="img-overlay"></div>
+            <div class="absolute bottom-4 left-4 img-card-content">
               <div class="text-emerald-200 font-display text-lg font-semibold">HDPE Fencing</div>
             </div>
           </div>
@@ -371,12 +361,10 @@ export function amberwayPage(): string {
 
         <!-- Kraft Horse Walker -->
         <div class="card-hover bg-white rounded-3xl overflow-hidden shadow-sm border border-gray-100 product-card" data-category="equipment">
-          <div class="h-56 bg-gradient-to-br from-violet-800 to-violet-950 flex items-center justify-center relative overflow-hidden">
-            <div class="absolute inset-0 opacity-20">
-              <div class="absolute top-4 right-4 w-32 h-32 bg-violet-400 rounded-full blur-[60px]"></div>
-            </div>
-            <div class="text-center relative z-10">
-              <i class="fas fa-sync-alt text-violet-300 text-5xl mb-3"></i>
+          <div class="h-56 relative overflow-hidden">
+            <img src="https://images.unsplash.com/photo-1534361960057-19889db9621e?w=800&q=80" alt="Kraft Horse Walker" class="product-img" onerror="this.parentElement.style.background='linear-gradient(135deg,#5b21b6,#2e1065)'">
+            <div class="img-overlay"></div>
+            <div class="absolute bottom-4 left-4 img-card-content">
               <div class="text-violet-200 font-display text-lg font-semibold">Kraft</div>
             </div>
           </div>
@@ -397,12 +385,10 @@ export function amberwayPage(): string {
 
         <!-- Treadmills -->
         <div class="card-hover bg-white rounded-3xl overflow-hidden shadow-sm border border-gray-100 product-card" data-category="equipment">
-          <div class="h-56 bg-gradient-to-br from-rose-800 to-rose-950 flex items-center justify-center relative overflow-hidden">
-            <div class="absolute inset-0 opacity-20">
-              <div class="absolute bottom-4 left-4 w-32 h-32 bg-rose-400 rounded-full blur-[60px]"></div>
-            </div>
-            <div class="text-center relative z-10">
-              <i class="fas fa-running text-rose-300 text-5xl mb-3"></i>
+          <div class="h-56 relative overflow-hidden">
+            <img src="https://images.unsplash.com/photo-1598974357801-cbca100e65d3?w=800&q=80" alt="Equine Treadmill" class="product-img" onerror="this.parentElement.style.background='linear-gradient(135deg,#be123c,#4c0519)'">
+            <div class="img-overlay"></div>
+            <div class="absolute bottom-4 left-4 img-card-content">
               <div class="text-rose-200 font-display text-lg font-semibold">Treadmills</div>
             </div>
           </div>
@@ -423,12 +409,10 @@ export function amberwayPage(): string {
 
         <!-- Therapeutic Solutions -->
         <div class="card-hover bg-white rounded-3xl overflow-hidden shadow-sm border border-gray-100 product-card" data-category="equipment">
-          <div class="h-56 bg-gradient-to-br from-teal-800 to-teal-950 flex items-center justify-center relative overflow-hidden">
-            <div class="absolute inset-0 opacity-20">
-              <div class="absolute top-4 left-4 w-32 h-32 bg-teal-400 rounded-full blur-[60px]"></div>
-            </div>
-            <div class="text-center relative z-10">
-              <i class="fas fa-heartbeat text-teal-300 text-5xl mb-3"></i>
+          <div class="h-56 relative overflow-hidden">
+            <img src="https://images.pexels.com/photos/1730760/pexels-photo-1730760.jpeg?auto=compress&w=800" alt="Equine Therapeutic Solutions" class="product-img" onerror="this.parentElement.style.background='linear-gradient(135deg,#0f766e,#042f2e)'">
+            <div class="img-overlay"></div>
+            <div class="absolute bottom-4 left-4 img-card-content">
               <div class="text-teal-200 font-display text-lg font-semibold">Therapy</div>
             </div>
           </div>
@@ -449,12 +433,10 @@ export function amberwayPage(): string {
 
         <!-- Fly Spray System -->
         <div class="card-hover bg-white rounded-3xl overflow-hidden shadow-sm border border-gray-100 product-card" data-category="fencing">
-          <div class="h-56 bg-gradient-to-br from-lime-800 to-lime-950 flex items-center justify-center relative overflow-hidden">
-            <div class="absolute inset-0 opacity-20">
-              <div class="absolute bottom-4 right-4 w-32 h-32 bg-lime-400 rounded-full blur-[60px]"></div>
-            </div>
-            <div class="text-center relative z-10">
-              <i class="fas fa-spray-can text-lime-300 text-5xl mb-3"></i>
+          <div class="h-56 relative overflow-hidden">
+            <img src="https://images.unsplash.com/photo-1553284965-83fd3e82fa5a?w=800&q=80" alt="Automated Fly Spray System" class="product-img" onerror="this.parentElement.style.background='linear-gradient(135deg,#4d7c0f,#1a2e05)'">
+            <div class="img-overlay"></div>
+            <div class="absolute bottom-4 left-4 img-card-content">
               <div class="text-lime-200 font-display text-lg font-semibold">Fly Control</div>
             </div>
           </div>
@@ -550,7 +532,7 @@ export function amberwayPage(): string {
   </section>
 
   <!-- Design Center CTA -->
-  <section class="py-24 hero-gradient relative overflow-hidden">
+  <section class="py-24 hero-gradient relative overflow-hidden" style="background-image: linear-gradient(rgba(26,26,46,0.85), rgba(45,24,16,0.9)), url('https://sspark.genspark.ai/cfimages?u1=39f4BAN3fZwWcDbRzeKRpUOZlF%2BWSwWzjQi768uXx89FRAhe2MREdbk7ptyeD2CrnjPkf7wwFYsUwOgA7jrOzMwszef%2BdCvozQX3iDqZ%2BVG0DsWchXpOlgPFfdMrZMGjXnnqJ3wYo8za&u2=iR%2FFU6s1gZP5CNZo&width=2560'); background-size: cover; background-position: center;">
     <div class="absolute inset-0 opacity-10">
       <div class="absolute top-0 right-0 w-96 h-96 bg-amber-500 rounded-full blur-[150px]"></div>
     </div>

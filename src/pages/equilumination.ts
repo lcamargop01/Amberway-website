@@ -4,6 +4,7 @@ export function equiluminationPage(): string {
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="icon" type="image/svg+xml" href="/static/favicon.svg">
   <title>EquiLumination | Premium Equine Lighting Solutions - LED & Fluorescent</title>
   <meta name="description" content="The most comprehensive equine lighting line on the market. LED and fluorescent fixtures designed specifically for horse facilities. Arena, barn, stall, and wet location lighting.">
   <script src="https://cdn.tailwindcss.com"></script>
@@ -24,6 +25,10 @@ export function equiluminationPage(): string {
     * { font-family: 'DM Sans', sans-serif; }
     .font-heading { font-family: 'Space Grotesk', sans-serif; }
     .lux-hero { background: linear-gradient(135deg, #0f172a 0%, #1e1b4b 40%, #0c4a6e 100%); }
+    .lux-hero-img { position: relative; }
+    .lux-hero-img::before { content: ''; position: absolute; inset: 0; background: url("https://sspark.genspark.ai/cfimages?u1=Alg%2BuhnP7c5xrzj8Hy42futpuBjkUAUeQz7ODcppjhyoPH%2BkizWImn%2BpvXa3XNCHk11pfHl%2F27J3kzxkA3n1Xv7714S3qshkXfEeRr9TCEqzoeyy8ogJCNUSAS%2FSsY2y3HuQiPgi&u2=dqifGNPiT4Uy%2BpKf&width=2560") center/cover no-repeat; opacity: 0.15; }
+    .product-img { width: 100%; height: 100%; object-fit: cover; }
+    .img-overlay { position: absolute; inset: 0; background: linear-gradient(to top, rgba(0,0,0,0.5) 0%, rgba(0,0,0,0.05) 60%); z-index: 1; }
     .lux-gradient { background: linear-gradient(135deg, #4f46e5 0%, #818cf8 100%); }
     .glass { backdrop-filter: blur(16px); background: rgba(255,255,255,0.05); border: 1px solid rgba(255,255,255,0.08); }
     .glow { box-shadow: 0 0 60px rgba(99,102,241,0.15); }
@@ -68,7 +73,7 @@ export function equiluminationPage(): string {
   </nav>
 
   <!-- Hero -->
-  <section class="lux-hero min-h-screen flex items-center relative overflow-hidden">
+  <section class="lux-hero lux-hero-img min-h-screen flex items-center relative overflow-hidden">
     <div class="absolute inset-0">
       <div class="absolute top-10 left-1/2 -translate-x-1/2 w-96 h-96 bg-indigo-500 rounded-full blur-[200px] opacity-15"></div>
       <div class="absolute bottom-0 right-0 w-72 h-72 bg-blue-500 rounded-full blur-[150px] opacity-10"></div>
@@ -126,11 +131,10 @@ export function equiluminationPage(): string {
       <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
         <!-- LED Arena High Bay -->
         <div class="card-lift bg-white rounded-3xl overflow-hidden shadow-sm border border-gray-100">
-          <div class="h-52 bg-gradient-to-br from-indigo-600 to-indigo-900 flex items-center justify-center relative">
-            <div class="light-pulse rounded-2xl p-6 bg-indigo-500/20">
-              <i class="fas fa-warehouse text-indigo-200 text-5xl"></i>
-            </div>
-            <div class="absolute top-4 right-4 bg-indigo-400 text-white text-xs font-bold px-3 py-1 rounded-full">LED</div>
+          <div class="h-52 relative overflow-hidden">
+            <img src="https://sspark.genspark.ai/cfimages?u1=Alg%2BuhnP7c5xrzj8Hy42futpuBjkUAUeQz7ODcppjhyoPH%2BkizWImn%2BpvXa3XNCHk11pfHl%2F27J3kzxkA3n1Xv7714S3qshkXfEeRr9TCEqzoeyy8ogJCNUSAS%2FSsY2y3HuQiPgi&u2=dqifGNPiT4Uy%2BpKf&width=2560" alt="LED Arena High Bay Lighting" class="product-img" onerror="this.parentElement.style.background='linear-gradient(135deg,#4338ca,#312e81)'">
+            <div class="img-overlay"></div>
+            <div class="absolute top-4 right-4 bg-indigo-400 text-white text-xs font-bold px-3 py-1 rounded-full z-10">LED</div>
           </div>
           <div class="p-6">
             <h3 class="font-heading text-xl font-bold">LED Arena High Bays</h3>
@@ -144,10 +148,9 @@ export function equiluminationPage(): string {
         </div>
         <!-- Fluorescent High Bay -->
         <div class="card-lift bg-white rounded-3xl overflow-hidden shadow-sm border border-gray-100">
-          <div class="h-52 bg-gradient-to-br from-blue-600 to-blue-900 flex items-center justify-center relative">
-            <div class="light-pulse rounded-2xl p-6 bg-blue-500/20">
-              <i class="fas fa-grip-lines-vertical text-blue-200 text-5xl"></i>
-            </div>
+          <div class="h-52 relative overflow-hidden">
+            <img src="https://sspark.genspark.ai/cfimages?u1=39f4BAN3fZwWcDbRzeKRpUOZlF%2BWSwWzjQi768uXx89FRAhe2MREdbk7ptyeD2CrnjPkf7wwFYsUwOgA7jrOzMwszef%2BdCvozQX3iDqZ%2BVG0DsWchXpOlgPFfdMrZMGjXnnqJ3wYo8za&u2=iR%2FFU6s1gZP5CNZo&width=2560" alt="Fluorescent High Bay Fixtures" class="product-img" onerror="this.parentElement.style.background='linear-gradient(135deg,#2563eb,#1e3a8a)'">
+            <div class="img-overlay"></div>
           </div>
           <div class="p-6">
             <h3 class="font-heading text-xl font-bold">Fluorescent High Bays</h3>
@@ -161,11 +164,10 @@ export function equiluminationPage(): string {
         </div>
         <!-- Vapor-Proof -->
         <div class="card-lift bg-white rounded-3xl overflow-hidden shadow-sm border border-gray-100">
-          <div class="h-52 bg-gradient-to-br from-sky-600 to-sky-900 flex items-center justify-center relative">
-            <div class="light-pulse rounded-2xl p-6 bg-sky-500/20">
-              <i class="fas fa-tint-slash text-sky-200 text-5xl"></i>
-            </div>
-            <div class="absolute top-4 right-4 bg-sky-400 text-white text-xs font-bold px-3 py-1 rounded-full">WET RATED</div>
+          <div class="h-52 relative overflow-hidden">
+            <img src="https://sspark.genspark.ai/cfimages?u1=6dygGbYmhEB4DRifjGq%2F0y%2BkoZHIjcpEctDqCpI2nQLqrCQk0katFi6u7AIbcWydWvc4QokKozkiObvbeFaqvkRaENTyJgy51SFZMbh6X0SzvJfoFxNKq3Chf97rTJdCHEtvx6PfqDbjBbvjq0hm&u2=XEXgPUsiMPcFOwlD&width=2560" alt="Vapor-Proof LED Barn Fixtures" class="product-img" onerror="this.parentElement.style.background='linear-gradient(135deg,#0284c7,#0c4a6e)'">
+            <div class="img-overlay"></div>
+            <div class="absolute top-4 right-4 bg-sky-400 text-white text-xs font-bold px-3 py-1 rounded-full z-10">WET RATED</div>
           </div>
           <div class="p-6">
             <h3 class="font-heading text-xl font-bold">Vapor-Proof Fixtures</h3>
@@ -179,10 +181,9 @@ export function equiluminationPage(): string {
         </div>
         <!-- Stall Lights -->
         <div class="card-lift bg-white rounded-3xl overflow-hidden shadow-sm border border-gray-100">
-          <div class="h-52 bg-gradient-to-br from-violet-600 to-violet-900 flex items-center justify-center relative">
-            <div class="light-pulse rounded-2xl p-6 bg-violet-500/20">
-              <i class="fas fa-lightbulb text-violet-200 text-5xl"></i>
-            </div>
+          <div class="h-52 relative overflow-hidden">
+            <img src="https://sspark.genspark.ai/cfimages?u1=CZhd7WZoxpmx7sKDDu%2Fs1AT2De8SbNIWSqrm0%2BAXDaQNLjuaTZIsIg08tB5sUKNNmzbOw7gVj7MFwgLsNz4DOToFq6EE7QVnk2A1qC6ApZaXZrCBwTqCGKHtt2jlcDF3QW%2FiMWNraxTihNp1TINEO2yWm5REOS02okYHqs7jUB127w%3D%3D&u2=FQIZ%2F2fYaZ4Hx7A4&width=2560" alt="Equine Stall Lighting" class="product-img" onerror="this.parentElement.style.background='linear-gradient(135deg,#7c3aed,#4c1d95)'">
+            <div class="img-overlay"></div>
           </div>
           <div class="p-6">
             <h3 class="font-heading text-xl font-bold">Stall Lighting</h3>
@@ -196,10 +197,9 @@ export function equiluminationPage(): string {
         </div>
         <!-- Aisle Lighting -->
         <div class="card-lift bg-white rounded-3xl overflow-hidden shadow-sm border border-gray-100">
-          <div class="h-52 bg-gradient-to-br from-emerald-600 to-emerald-900 flex items-center justify-center relative">
-            <div class="light-pulse rounded-2xl p-6 bg-emerald-500/20">
-              <i class="fas fa-road text-emerald-200 text-5xl"></i>
-            </div>
+          <div class="h-52 relative overflow-hidden">
+            <img src="https://sspark.genspark.ai/cfimages?u1=qHsOqM8DGYE7STOFB7R1nyDz8mld9uGxLbBTvMEiF07PAPk6JgHl9S0x3YYTQ5IGfVe81YpjJc6S0Hp%2F3zctCsZckf1oKjb%2Fq3SqAff6JsFPABJGeAaA&u2=xE3tekpLAGWxb%2FkB&width=2560" alt="Barn Aisle Way Lighting" class="product-img" onerror="this.parentElement.style.background='linear-gradient(135deg,#059669,#064e3b)'">
+            <div class="img-overlay"></div>
           </div>
           <div class="p-6">
             <h3 class="font-heading text-xl font-bold">Aisle Way Lighting</h3>
@@ -213,11 +213,10 @@ export function equiluminationPage(): string {
         </div>
         <!-- LED Retrofit -->
         <div class="card-lift bg-white rounded-3xl overflow-hidden shadow-sm border border-gray-100">
-          <div class="h-52 bg-gradient-to-br from-amber-600 to-amber-900 flex items-center justify-center relative">
-            <div class="light-pulse rounded-2xl p-6 bg-amber-500/20">
-              <i class="fas fa-sync-alt text-amber-200 text-5xl"></i>
-            </div>
-            <div class="absolute top-4 right-4 bg-green-500 text-white text-xs font-bold px-3 py-1 rounded-full">SAVE 60%</div>
+          <div class="h-52 relative overflow-hidden">
+            <img src="https://sspark.genspark.ai/cfimages?u1=5RZ2K9pNRnZ7FaSysYBwkoex4ynmjxgfzWpLw84pnEsYqsHrE9bZF09UdLysJQxj0Y7gcqqfX939QNUKiu0wj6REgpgITJlY5CiAVrYPjOLqR8EOK49dkmFU5EjYFzww7tLzA164dHJbfMmJ2dtnUUHghpFF%2BLtCjTv0aYVlib3yqxwXYQ%3D%3D&u2=AgP%2F2EYzlenSMWjG&width=2560" alt="LED Retrofit Kits for barns" class="product-img" onerror="this.parentElement.style.background='linear-gradient(135deg,#d97706,#78350f)'">
+            <div class="img-overlay"></div>
+            <div class="absolute top-4 right-4 bg-green-500 text-white text-xs font-bold px-3 py-1 rounded-full z-10">SAVE 60%</div>
           </div>
           <div class="p-6">
             <h3 class="font-heading text-xl font-bold">LED Retrofit Kits</h3>
@@ -282,7 +281,9 @@ export function equiluminationPage(): string {
     <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
       <div class="grid lg:grid-cols-2 gap-16 items-center">
         <div class="order-2 lg:order-1">
-          <div class="bg-gradient-to-br from-indigo-50 to-blue-50 rounded-3xl p-10 border border-indigo-100 glow">
+          <div class="bg-gradient-to-br from-indigo-50 to-blue-50 rounded-3xl overflow-hidden border border-indigo-100 glow">
+            <img src="https://sspark.genspark.ai/cfimages?u1=C42ra%2B%2BsD1sqwhl4mjXJwPH6qrN4UMKQICg7U%2FkLYCPtD%2BIGrjfO4CqP379AY3pO5t2tN7fsu4B%2FPp7ShkO3lnHpM6oRAG5uAKQXe5NQWlLUmZ50GZTPriIDZJ91HKBNNw%2B14aJv1zfBz1Y%3D&u2=kk%2FtfsC1S1SeseFl&width=2560" alt="Lit indoor riding arena" class="w-full h-52 object-cover">
+            <div class="p-8">
             <div class="grid grid-cols-2 gap-6">
               <div class="bg-white rounded-2xl p-6 text-center shadow-sm">
                 <div class="text-3xl font-bold text-indigo-600 font-heading">1,500+</div>
@@ -300,6 +301,7 @@ export function equiluminationPage(): string {
                 <div class="text-3xl font-bold text-indigo-600 font-heading">#1</div>
                 <div class="text-gray-500 text-sm mt-1">Architect Spec'd</div>
               </div>
+            </div>
             </div>
           </div>
         </div>
@@ -347,7 +349,7 @@ export function equiluminationPage(): string {
   </section>
 
   <!-- Contact -->
-  <section id="contact" class="py-24 lux-hero relative overflow-hidden">
+  <section id="contact" class="py-24 lux-hero relative overflow-hidden" style="background-image: linear-gradient(rgba(15,23,42,0.88), rgba(30,27,75,0.92)), url('https://sspark.genspark.ai/cfimages?u1=C42ra%2B%2BsD1sqwhl4mjXJwPH6qrN4UMKQICg7U%2FkLYCPtD%2BIGrjfO4CqP379AY3pO5t2tN7fsu4B%2FPp7ShkO3lnHpM6oRAG5uAKQXe5NQWlLUmZ50GZTPriIDZJ91HKBNNw%2B14aJv1zfBz1Y%3D&u2=kk%2FtfsC1S1SeseFl&width=2560'); background-size: cover; background-position: center;">
     <div class="absolute inset-0 opacity-15">
       <div class="absolute top-0 left-1/2 w-80 h-80 bg-indigo-500 rounded-full blur-[150px]"></div>
     </div>

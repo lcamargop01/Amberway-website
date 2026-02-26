@@ -4,6 +4,7 @@ export function coolBarnsPage(): string {
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="icon" type="image/svg+xml" href="/static/favicon.svg">
   <title>Cool Barns | Equine Ventilation, Cooling & Heating Solutions</title>
   <meta name="description" content="Keep your horses cool and comfortable with premium barn fans, evaporative cooling, and heating solutions. Custom ventilation design for every facility.">
   <script src="https://cdn.tailwindcss.com"></script>
@@ -28,6 +29,8 @@ export function coolBarnsPage(): string {
     .frost-glass { backdrop-filter: blur(12px); background: rgba(255,255,255,0.06); border: 1px solid rgba(255,255,255,0.1); }
     .card-lift { transition: all 0.4s cubic-bezier(0.25, 0.46, 0.45, 0.94); }
     .card-lift:hover { transform: translateY(-6px); box-shadow: 0 20px 50px rgba(0,0,0,0.12); }
+    .product-img { width: 100%; height: 100%; object-fit: cover; }
+    .img-overlay { position: absolute; inset: 0; background: linear-gradient(to top, rgba(0,0,0,0.5) 0%, rgba(0,0,0,0.05) 60%); z-index: 1; }
     .fan-spin { animation: spin 8s linear infinite; }
     .fan-spin-fast:hover .fan-icon { animation: spin 1s linear infinite; }
     @keyframes spin { from { transform: rotate(0deg); } to { transform: rotate(360deg); } }
@@ -71,7 +74,7 @@ export function coolBarnsPage(): string {
   </nav>
 
   <!-- Hero -->
-  <section class="cool-hero wave-bg min-h-screen flex items-center relative">
+  <section class="cool-hero wave-bg min-h-screen flex items-center relative" style="background-image: linear-gradient(rgba(4,47,46,0.82), rgba(14,116,144,0.75)), url('https://images.unsplash.com/photo-1553284965-83fd3e82fa5a?w=1920&q=80'); background-size: cover; background-position: center;">
     <div class="absolute inset-0 opacity-20">
       <div class="absolute top-20 right-20 w-80 h-80 bg-cyan-500 rounded-full blur-[140px]"></div>
       <div class="absolute bottom-40 left-10 w-60 h-60 bg-teal-400 rounded-full blur-[100px]"></div>
@@ -99,10 +102,8 @@ export function coolBarnsPage(): string {
         </div>
         <div class="hidden lg:flex justify-center">
           <div class="relative">
-            <div class="w-72 h-72 rounded-full bg-gradient-to-br from-cyan-500/20 to-teal-500/20 flex items-center justify-center border border-cyan-500/20">
-              <div class="w-52 h-52 rounded-full bg-gradient-to-br from-cyan-500/30 to-teal-500/30 flex items-center justify-center border border-cyan-400/20">
-                <i class="fas fa-fan text-cyan-400 text-8xl fan-spin"></i>
-              </div>
+            <div class="w-80 h-80 rounded-3xl overflow-hidden border-2 border-cyan-500/30 shadow-2xl shadow-cyan-500/20">
+              <img src="https://sspark.genspark.ai/cfimages?u1=pZ%2FmaGfjm1FqpH1DmfTu9AkSvbaU4YuLkwF4NaNHkhup4u3%2FHr%2FHDo8yTHzUnkVaRoy%2B7bUqLWFCE5j1Ahp4SqzSTOhZe%2BlVKNfHsDBUQNlDnz%2BeaIOlcJL8ZmtkCQUxb9o8pTDx8QqxL1GMISeXzhpJdg%2BMFcDfsEcuOzWt&u2=KIExkTEs%2BMwTuqNS&width=2560" alt="Barn stall cooling fan" class="w-full h-full object-cover">
             </div>
             <div class="absolute -top-2 -right-2 frost-glass rounded-2xl px-4 py-3">
               <div class="text-cyan-300 text-xs font-medium">Energy Savings</div>
@@ -127,10 +128,9 @@ export function coolBarnsPage(): string {
         <p class="text-gray-500 mt-4 max-w-2xl mx-auto text-lg">Individual horses have unique needs. We design custom ventilation, cooling, and heating solutions tailored to each horse and each barn.</p>
       </div>
       <div class="grid md:grid-cols-3 gap-8">
-        <div class="card-lift bg-gradient-to-br from-cyan-50 to-teal-50 rounded-3xl p-8 border border-cyan-100">
-          <div class="w-16 h-16 rounded-2xl bg-cyan-500 flex items-center justify-center mb-6">
-            <i class="fas fa-fan text-white text-2xl"></i>
-          </div>
+        <div class="card-lift bg-gradient-to-br from-cyan-50 to-teal-50 rounded-3xl overflow-hidden border border-cyan-100">
+          <img src="https://sspark.genspark.ai/cfimages?u1=3Dl0lB%2FplYcQPVZ8koeYRuA0zTdVtheu06mdYWBI3b%2BI26MY8e%2F2NVNUTn%2Bfzn9IIx12JDdcbXvSotvUw97kvcd5gf4iVoO02gxXL9zGI4BpQaCeiCbZVV5C1aDffsXZvA53RDMv%2FcmK&u2=1wnfMfIkrSR7yPL0&width=2560" alt="Barn mechanical ventilation system" class="w-full h-44 object-cover">
+          <div class="p-8 pt-6">
           <h3 class="font-heading text-xl font-bold text-gray-900">Air Circulation</h3>
           <p class="text-gray-500 mt-3 text-sm leading-relaxed">Maximum airflow stall fans, overhead barn fans, and directional circulation systems. Keep air moving without creating drafts that stress horses.</p>
           <ul class="mt-5 space-y-2">
@@ -138,11 +138,11 @@ export function coolBarnsPage(): string {
             <li class="flex items-center gap-2 text-sm text-gray-600"><i class="fas fa-check text-cyan-500 text-xs"></i> HVLS Overhead Fans</li>
             <li class="flex items-center gap-2 text-sm text-gray-600"><i class="fas fa-check text-cyan-500 text-xs"></i> Directional Systems</li>
           </ul>
-        </div>
-        <div class="card-lift bg-gradient-to-br from-blue-50 to-indigo-50 rounded-3xl p-8 border border-blue-100">
-          <div class="w-16 h-16 rounded-2xl bg-blue-500 flex items-center justify-center mb-6">
-            <i class="fas fa-snowflake text-white text-2xl"></i>
           </div>
+        </div>
+        <div class="card-lift bg-gradient-to-br from-blue-50 to-indigo-50 rounded-3xl overflow-hidden border border-blue-100">
+          <img src="https://sspark.genspark.ai/cfimages?u1=XbvNMdp77gFVNfPSEBXilU48TtpPyQak0xRVwFnVxueCNSbDM6EJs6llI6gHmzGMq7PKmPmBBvxCFlhtvCc5UfuUT1pDSRt2sqmYx4LScUCSPlXyCc%2Fgafrk34U%2Fao44qC%2BrFj3tVxYyBSbcXxi%2F6a5cXR3Ei4Ui8S3nd7O70dE8&u2=QzAX11AJV1jQWrP%2F&width=2560" alt="Well-ventilated horse barn" class="w-full h-44 object-cover">
+          <div class="p-8 pt-6">
           <h3 class="font-heading text-xl font-bold text-gray-900">Cooling Solutions</h3>
           <p class="text-gray-500 mt-3 text-sm leading-relaxed">Evaporative cooling, misting systems, and spot cooling for hot climates. Reduce barn temperatures by up to 20 degrees naturally.</p>
           <ul class="mt-5 space-y-2">
@@ -150,11 +150,11 @@ export function coolBarnsPage(): string {
             <li class="flex items-center gap-2 text-sm text-gray-600"><i class="fas fa-check text-blue-500 text-xs"></i> Misting Systems</li>
             <li class="flex items-center gap-2 text-sm text-gray-600"><i class="fas fa-check text-blue-500 text-xs"></i> Spot Cooling</li>
           </ul>
-        </div>
-        <div class="card-lift bg-gradient-to-br from-orange-50 to-red-50 rounded-3xl p-8 border border-orange-100">
-          <div class="w-16 h-16 rounded-2xl bg-orange-500 flex items-center justify-center mb-6">
-            <i class="fas fa-fire text-white text-2xl"></i>
           </div>
+        </div>
+        <div class="card-lift bg-gradient-to-br from-orange-50 to-red-50 rounded-3xl overflow-hidden border border-orange-100">
+          <img src="https://sspark.genspark.ai/cfimages?u1=InId2%2BiTn5CcOX52jXpF7GkUVU8JZDJigzADX9Ft928AyVJxEJ5cl%2Bh94q0JkkNeBgmXjxnrOx%2BPR1emAEM8YQWFfneKdYW%2Bs%2BkA8uSo%2FmZZ6vEsrB7oPxy4YL35hDWx7zVtga0s&u2=sf1oQw6NS4EdSLhU&width=2560" alt="Safe barn heating solutions" class="w-full h-44 object-cover">
+          <div class="p-8 pt-6">
           <h3 class="font-heading text-xl font-bold text-gray-900">Heating Solutions</h3>
           <p class="text-gray-500 mt-3 text-sm leading-relaxed">Infrared heaters, radiant panels, and spot heating for winter comfort. Safe, horse-friendly warmth for stalls, wash areas, and grooming spaces.</p>
           <ul class="mt-5 space-y-2">
@@ -162,6 +162,7 @@ export function coolBarnsPage(): string {
             <li class="flex items-center gap-2 text-sm text-gray-600"><i class="fas fa-check text-orange-500 text-xs"></i> Radiant Panels</li>
             <li class="flex items-center gap-2 text-sm text-gray-600"><i class="fas fa-check text-orange-500 text-xs"></i> Spot Heating</li>
           </ul>
+          </div>
         </div>
       </div>
     </div>
@@ -176,8 +177,9 @@ export function coolBarnsPage(): string {
       </div>
       <div class="grid md:grid-cols-2 lg:grid-cols-4 gap-6">
         <div class="card-lift bg-white rounded-2xl overflow-hidden shadow-sm border border-gray-100 fan-spin-fast">
-          <div class="h-44 bg-gradient-to-br from-cyan-600 to-teal-700 flex items-center justify-center">
-            <i class="fas fa-fan text-white/80 text-6xl fan-icon transition-all"></i>
+          <div class="h-44 relative overflow-hidden bg-gradient-to-br from-cyan-700 to-teal-900">
+            <img src="https://sspark.genspark.ai/cfimages?u1=YRxxDjxbSZvbCQHj5xVXOMOC1WFckOVMn3daKwhyQUNvcPhu%2BbVz4n2bpsbvAcDLz0xlMxKNTC%2BsKdS4BlTjLm4peGnCANw3hsHtH5Kgwg8q4qZSArrs0HkV&u2=SXVKN4AzOgz4w49p&width=2560" alt="12 inch Stall Fan" class="product-img" onerror="this.parentElement.style.background='linear-gradient(135deg,#0e7490,#134e4a)'">
+            <div class="img-overlay"></div>
           </div>
           <div class="p-5">
             <h3 class="font-heading font-bold text-gray-900">12" Stall Fan</h3>
@@ -190,8 +192,9 @@ export function coolBarnsPage(): string {
           </div>
         </div>
         <div class="card-lift bg-white rounded-2xl overflow-hidden shadow-sm border border-gray-100 fan-spin-fast">
-          <div class="h-44 bg-gradient-to-br from-blue-600 to-blue-800 flex items-center justify-center">
-            <i class="fas fa-fan text-white/80 text-6xl fan-icon transition-all"></i>
+          <div class="h-44 relative overflow-hidden bg-gradient-to-br from-blue-700 to-blue-900">
+            <img src="https://sspark.genspark.ai/cfimages?u1=Q2IJv5yNDHJF%2F9gtXYbvl56XD9knIE0GLvNE8DEZP2P7Zi0D5oSJ6F4fRjE%2BthdZSqZ7GPb6Iba38e4clK0umGU3XmKut0A%3D&u2=rx3k2SeZBWk18sYS&width=2560" alt="18 inch High-Flow Fan" class="product-img" onerror="this.parentElement.style.background='linear-gradient(135deg,#1d4ed8,#1e3a5f)'">
+            <div class="img-overlay"></div>
           </div>
           <div class="p-5">
             <h3 class="font-heading font-bold text-gray-900">18" High-Flow Fan</h3>
@@ -204,8 +207,9 @@ export function coolBarnsPage(): string {
           </div>
         </div>
         <div class="card-lift bg-white rounded-2xl overflow-hidden shadow-sm border border-gray-100">
-          <div class="h-44 bg-gradient-to-br from-sky-600 to-indigo-700 flex items-center justify-center">
-            <i class="fas fa-snowflake text-white/80 text-6xl"></i>
+          <div class="h-44 relative overflow-hidden bg-gradient-to-br from-green-700 to-green-900">
+            <img src="https://sspark.genspark.ai/cfimages?u1=IZ7OoosBdYip%2FfnN3TmVhVjgCDByS3%2FzxWNUn8uKP9V5hHeMkiVJ7pFcVmXNTmwnORRzhxTVuXD1s6u88enUmIyCFUe62NzdoMXVvJtRVFPYVAhWcYEa%2Fy69MM2bRkHN%2BWV%2BrlvLdRuRSsu0wHS6qR4H7jTmffuvg3mYjyePrCWXqNJ%2F2xbkr44m9GM%3D&u2=lrS3oJLZNZnfDoHU&width=2560" alt="Equine Evaporative Cooler" class="product-img" onerror="this.parentElement.style.background='linear-gradient(135deg,#15803d,#14532d)'">
+            <div class="img-overlay"></div>
           </div>
           <div class="p-5">
             <h3 class="font-heading font-bold text-gray-900">Evaporative Cooler</h3>
@@ -218,8 +222,9 @@ export function coolBarnsPage(): string {
           </div>
         </div>
         <div class="card-lift bg-white rounded-2xl overflow-hidden shadow-sm border border-gray-100">
-          <div class="h-44 bg-gradient-to-br from-orange-500 to-red-600 flex items-center justify-center">
-            <i class="fas fa-fire text-white/80 text-6xl"></i>
+          <div class="h-44 relative overflow-hidden bg-gradient-to-br from-orange-700 to-orange-900">
+            <img src="https://images.unsplash.com/photo-1553284965-83fd3e82fa5a?w=600&q=80" alt="Horse barn with climate control" class="product-img" onerror="this.parentElement.style.background='linear-gradient(135deg,#c2410c,#7c2d12)'">
+            <div class="img-overlay"></div>
           </div>
           <div class="p-5">
             <h3 class="font-heading font-bold text-gray-900">Infrared Heater</h3>
@@ -275,7 +280,7 @@ export function coolBarnsPage(): string {
           </div>
         </div>
         <div class="bg-gradient-to-br from-cyan-50 to-teal-50 rounded-3xl p-12 text-center border border-cyan-100">
-          <i class="fas fa-fan text-cyan-300 text-9xl mb-8 fan-spin"></i>
+          <img src="https://thehorse.com/wp-content/uploads/2022/09/iStock-524384104-900x600.jpg" alt="Well-ventilated barn interior" class="w-full h-48 object-cover rounded-2xl mb-8">
           <div class="grid grid-cols-2 gap-6">
             <div class="bg-white rounded-2xl p-5 shadow-sm">
               <div class="text-3xl font-bold text-cyan-600 font-heading">500+</div>

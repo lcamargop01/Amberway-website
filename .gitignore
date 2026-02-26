@@ -1,0 +1,14 @@
+node_modules/
+dist/
+.wrangler/
+.dev.vars
+*.log
+.pm2/
+pids/
+*.pid
+*.seed
+*.pid.lock
+*.tar.gz
+*.zip
+*.backup
+*.bak
